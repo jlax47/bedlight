@@ -21,7 +21,7 @@ to come out of their room.
 -   Timed overrides (e.g., force green for 30 minutes)
 -   Persistent configuration across reboots
 -   Runs as a systemd service
--   mDNS support (`http://bedlight.local:5000`)
+-   mDNS support (`http://bedlight.local`)
 -   Uses `gpiozero` with `lgpio` (no `RPi.GPIO` issues)
 
 ------------------------------------------------------------------------
@@ -49,7 +49,7 @@ cd bedlight
 sudo ./deploy.sh bedlight
 ```
 
-Then open: - `http://bedlight.local:5000` - or `http://<pi-ip>:5000`
+Then open: - `http://bedlight.local` - or `http://<pi-ip>`
 
 ------------------------------------------------------------------------
 
