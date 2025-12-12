@@ -1,0 +1,14 @@
+[Unit]
+Description=Bed Traffic Light Web App
+After=network.target
+
+[Service]
+ExecStart=/usr/bin/python3 /home/pi/bedlight/app.py
+WorkingDirectory=/home/pi/bedlight
+Restart=always
+User=pi
+AmbientCapabilities=CAP_NET_BIND_SERVICE
+
+[Install]
+WantedBy=multi-user.target
+

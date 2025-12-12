@@ -1,0 +1,9 @@
+{
+  "red_until": "07:00",
+  "yellow_until": "08:30",
+  "green_until": "12:00",
+  "enabled": true,
+  "start_at": "05:00",
+  "override_state": "auto",
+  "override_until": ""
+}
