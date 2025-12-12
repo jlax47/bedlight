@@ -116,8 +116,11 @@ Your configuration will be preserved.
 numbers - Check logs with `journalctl`
 
 **Can't reach bedlight.local** - Ensure avahi is running:
-`bash   sudo systemctl status avahi-daemon` - Try using the Pi's IP
-address instead
+
+``` bash
+sudo systemctl status avahi-daemon
+```
+ - Try using the Pi's IP address instead
 
 ------------------------------------------------------------------------
 
